@@ -1,0 +1,442 @@
+{
+ "208": {
+  "date": "2026-09-17",
+  "err": 6.0,
+  "ids": "F3518",
+  "iou": 0.39,
+  "nifc_ha": 42.0,
+  "our_ha": 45.0
+ },
+ "Anderson Butte Road MM4": {
+  "date": "2026-09-22",
+  "err": 116.0,
+  "ids": "F3994",
+  "iou": 0.34,
+  "nifc_ha": 31.0,
+  "our_ha": 66.0
+ },
+ "Atoka Lake": {
+  "date": "2026-09-15",
+  "err": -29.0,
+  "ids": "F3238",
+  "iou": 0.36,
+  "nifc_ha": 294.0,
+  "our_ha": 209.0
+ },
+ "Black Kettle": {
+  "date": "2026-09-15",
+  "err": 49.0,
+  "ids": "F3176",
+  "iou": 0.62,
+  "nifc_ha": 475.0,
+  "our_ha": 710.0
+ },
+ "Blue Ridge - Garfield": {
+  "date": "2026-09-04",
+  "err": 186.0,
+  "ids": "F1954",
+  "iou": 0.28,
+  "nifc_ha": 10.0,
+  "our_ha": 30.0
+ },
+ "Buckhorn": {
+  "date": "2026-09-12",
+  "err": 323.0,
+  "ids": "F2807",
+  "iou": 0.24,
+  "nifc_ha": 65.0,
+  "our_ha": 277.0
+ },
+ "Bull": {
+  "date": "2026-10-02",
+  "err": 238.6,
+  "ids": "F5782",
+  "iou": 0.294,
+  "nifc_ha": 515.5,
+  "our_ha": 1745.3
+ },
+ "Bunker Fire": {
+  "date": "2026-09-15",
+  "err": -55.0,
+  "ids": "F3233",
+  "iou": 0.31,
+  "nifc_ha": 1151.0,
+  "our_ha": 521.0
+ },
+ "COOLEY": {
+  "date": "2026-10-18",
+  "err": 104.7,
+  "ids": "F8086",
+  "iou": 0.484,
+  "nifc_ha": 419.6,
+  "our_ha": 858.8
+ },
+ "Coffee Pond Fire": {
+  "date": "2026-10-31",
+  "err": 471.3,
+  "ids": "F10967",
+  "iou": 0.175,
+  "nifc_ha": 7.8,
+  "our_ha": 44.4
+ },
+ "Cow Camp": {
+  "date": "2026-09-04",
+  "err": 68.0,
+  "ids": "F1983",
+  "iou": 0.37,
+  "nifc_ha": 88.0,
+  "our_ha": 148.0
+ },
+ "Craig Lake Fire": {
+  "date": "2026-10-11",
+  "err": 37.0,
+  "ids": "F7183",
+  "iou": 0.598,
+  "nifc_ha": 125.2,
+  "our_ha": 171.5
+ },
+ "DOME": {
+  "date": "2026-09-18",
+  "err": 316.0,
+  "ids": "F3397",
+  "iou": 0.24,
+  "nifc_ha": 476.0,
+  "our_ha": 1980.0
+ },
+ "Dome": {
+  "date": "2026-10-04",
+  "err": 70.0,
+  "ids": "F5932+F3397+F5933",
+  "iou": 0.588,
+  "nifc_ha": 2717.9,
+  "our_ha": 4621.3
+ },
+ "Drums": {
+  "date": "2026-09-17",
+  "err": 275.0,
+  "ids": "F3461",
+  "iou": 0.26,
+  "nifc_ha": 6.0,
+  "our_ha": 23.0
+ },
+ "Dry River": {
+  "date": "2026-09-17",
+  "err": 58.0,
+  "ids": "F3385",
+  "iou": 0.47,
+  "nifc_ha": 2079.0,
+  "our_ha": 3286.0
+ },
+ "Dudley": {
+  "date": "2026-09-03",
+  "err": 85.0,
+  "ids": "F0887",
+  "iou": 0.54,
+  "nifc_ha": 318.0,
+  "our_ha": 588.0
+ },
+ "East Fork Fire": {
+  "date": "2026-10-21",
+  "err": 62.1,
+  "ids": "F8462",
+  "iou": 0.493,
+  "nifc_ha": 110.6,
+  "our_ha": 179.3
+ },
+ "FLORISTON": {
+  "date": "2026-09-16",
+  "err": 301.0,
+  "ids": "F3465",
+  "iou": 0.24,
+  "nifc_ha": 120.0,
+  "our_ha": 483.0
+ },
+ "Floriston": {
+  "date": "2026-09-17",
+  "err": 100.0,
+  "ids": "F3465",
+  "iou": 0.49,
+  "nifc_ha": 248.0,
+  "our_ha": 495.0
+ },
+ "Foot Creek": {
+  "date": "2026-11-07",
+  "err": -87.8,
+  "ids": "F11538",
+  "iou": 0.062,
+  "nifc_ha": 276.2,
+  "our_ha": 33.6
+ },
+ "Four Corners": {
+  "date": "2026-09-09",
+  "err": -50.0,
+  "ids": "F2496",
+  "iou": 0.37,
+  "nifc_ha": 442.0,
+  "our_ha": 221.0
+ },
+ "GRACEMONT": {
+  "date": "2026-09-14",
+  "err": 67.0,
+  "ids": "F3082",
+  "iou": 0.36,
+  "nifc_ha": 543.0,
+  "our_ha": 906.0
+ },
+ "Garda Falls": {
+  "date": "2026-10-09",
+  "err": 152.0,
+  "ids": "F6935",
+  "iou": 0.221,
+  "nifc_ha": 29.5,
+  "our_ha": 74.4
+ },
+ "Gibby": {
+  "date": "2026-09-03",
+  "err": 29.0,
+  "ids": "F1826",
+  "iou": 0.2,
+  "nifc_ha": 87.0,
+  "our_ha": 113.0
+ },
+ "Gracemont": {
+  "date": "2026-09-15",
+  "err": 3.0,
+  "ids": "F3082",
+  "iou": 0.67,
+  "nifc_ha": 934.0,
+  "our_ha": 960.0
+ },
+ "Hatch Grande HB 1498 Request": {
+  "date": "2026-09-30",
+  "err": -72.1,
+  "ids": "F5400+F5401",
+  "iou": 0.135,
+  "nifc_ha": 3651.6,
+  "our_ha": 1018.4
+ },
+ "Hydra": {
+  "date": "2026-09-17",
+  "err": -21.0,
+  "ids": "F3388",
+  "iou": 0.5,
+  "nifc_ha": 381.0,
+  "our_ha": 301.0
+ },
+ "Jones": {
+  "date": "2026-10-06",
+  "err": -76.5,
+  "ids": "F6191",
+  "iou": 0.178,
+  "nifc_ha": 670.8,
+  "our_ha": 157.7
+ },
+ "Little Ridge": {
+  "date": "2026-11-25",
+  "err": -52.1,
+  "ids": "F13080",
+  "iou": 0.434,
+  "nifc_ha": 610.0,
+  "our_ha": 292.5
+ },
+ "Lucas": {
+  "date": "2026-09-12",
+  "err": 68.0,
+  "ids": "F2778",
+  "iou": 0.59,
+  "nifc_ha": 1406.0,
+  "our_ha": 2359.0
+ },
+ "Luna": {
+  "date": "2026-09-23",
+  "err": -70.0,
+  "ids": "F3987+F4127+F4128",
+  "iou": 0.15,
+  "nifc_ha": 3461.0,
+  "our_ha": 1023.0
+ },
+ "MEERS": {
+  "date": "2026-09-10",
+  "err": -44.0,
+  "ids": "F2504",
+  "iou": 0.43,
+  "nifc_ha": 370.0,
+  "our_ha": 207.0
+ },
+ "Marmot Peak": {
+  "date": "2026-09-25",
+  "err": 292.0,
+  "ids": "F4126",
+  "iou": 0.26,
+  "nifc_ha": 30.0,
+  "our_ha": 117.0
+ },
+ "Moonshine": {
+  "date": "2026-09-13",
+  "err": 14.0,
+  "ids": "F2412",
+  "iou": 0.69,
+  "nifc_ha": 2902.0,
+  "our_ha": 3308.0
+ },
+ "Needles": {
+  "date": "2026-09-06",
+  "err": -29.0,
+  "ids": "F2050",
+  "iou": 0.56,
+  "nifc_ha": 2435.0,
+  "our_ha": 1720.0
+ },
+ "PIUTE": {
+  "date": "2026-10-03",
+  "err": 101.1,
+  "ids": "F5722",
+  "iou": 0.414,
+  "nifc_ha": 73.0,
+  "our_ha": 146.9
+ },
+ "Paradise Rx": {
+  "date": "2026-10-20",
+  "err": -49.5,
+  "ids": "F8998",
+  "iou": 0.367,
+  "nifc_ha": 322.4,
+  "our_ha": 162.7
+ },
+ "Parker Lake": {
+  "date": "2026-09-03",
+  "err": 144.0,
+  "ids": "F0312",
+  "iou": 0.41,
+  "nifc_ha": 579.0,
+  "our_ha": 1413.0
+ },
+ "Powell": {
+  "date": "2026-09-15",
+  "err": 10.0,
+  "ids": "F3248",
+  "iou": 0.12,
+  "nifc_ha": 55.0,
+  "our_ha": 60.0
+ },
+ "Rafter 4B": {
+  "date": "2026-09-27",
+  "err": 7.0,
+  "ids": "F4767",
+  "iou": 0.65,
+  "nifc_ha": 868.0,
+  "our_ha": 930.0
+ },
+ "Range  47B": {
+  "date": "2026-10-25",
+  "err": -72.4,
+  "ids": "F9925",
+  "iou": 0.271,
+  "nifc_ha": 159.3,
+  "our_ha": 44.0
+ },
+ "Ranger Academy Burn 1 RX": {
+  "date": "2026-09-24",
+  "err": 212.0,
+  "ids": "F4430",
+  "iou": 0.09,
+  "nifc_ha": 8.0,
+  "our_ha": 26.0
+ },
+ "Ridge fire": {
+  "date": "2026-10-11",
+  "err": 67.0,
+  "ids": "F7182",
+  "iou": 0.584,
+  "nifc_ha": 104.0,
+  "our_ha": 173.7
+ },
+ "SRF 2026 Rx": {
+  "date": "2026-10-15",
+  "err": 30.6,
+  "ids": "F7628+F7793",
+  "iou": 0.248,
+  "nifc_ha": 201.4,
+  "our_ha": 263.1
+ },
+ "SW3": {
+  "date": "2026-09-05",
+  "err": 316.0,
+  "ids": "F1878",
+  "iou": 0.22,
+  "nifc_ha": 26.0,
+  "our_ha": 107.0
+ },
+ "Sisi": {
+  "date": "2026-09-12",
+  "err": -1.0,
+  "ids": "F1060",
+  "iou": 0.5,
+  "nifc_ha": 1292.0,
+  "our_ha": 1284.0
+ },
+ "Snow": {
+  "date": "2026-09-04",
+  "err": 1.0,
+  "ids": "F1876+F1981",
+  "iou": 0.58,
+  "nifc_ha": 4975.0,
+  "our_ha": 5037.0
+ },
+ "Star Lake": {
+  "date": "2026-09-13",
+  "err": -5.0,
+  "ids": "F2897",
+  "iou": 0.44,
+  "nifc_ha": 457.0,
+  "our_ha": 434.0
+ },
+ "Steele": {
+  "date": "2026-09-10",
+  "err": 332.0,
+  "ids": "F2624",
+  "iou": 0.23,
+  "nifc_ha": 18.0,
+  "our_ha": 78.0
+ },
+ "Swiss Roll": {
+  "date": "2026-09-14",
+  "err": 86.0,
+  "ids": "F2697",
+  "iou": 0.53,
+  "nifc_ha": 315.0,
+  "our_ha": 584.0
+ },
+ "Sycan": {
+  "date": "2026-09-13",
+  "err": -91.0,
+  "ids": "F2917",
+  "iou": 0.05,
+  "nifc_ha": 790.0,
+  "our_ha": 68.0
+ },
+ "Upton 2": {
+  "date": "2026-09-13",
+  "err": 82.0,
+  "ids": "F2995",
+  "iou": 0.51,
+  "nifc_ha": 52.0,
+  "our_ha": 94.0
+ },
+ "Upton 3": {
+  "date": "2026-09-16",
+  "err": 27.0,
+  "ids": "F3193",
+  "iou": 0.66,
+  "nifc_ha": 159.0,
+  "our_ha": 203.0
+ },
+ "Wild River": {
+  "date": "2026-11-02",
+  "err": -29.8,
+  "ids": "F11068",
+  "iou": 0.404,
+  "nifc_ha": 115.2,
+  "our_ha": 80.9
+ }
+}
